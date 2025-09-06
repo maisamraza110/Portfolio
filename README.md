@@ -82,13 +82,10 @@ Software Tester – Stepway (Feb 2019 – Apr 2021)
 ---
 
 📑 **Sample Artifacts**
-- [Manual Test Cases](./Manual-Testing/Test-Cases.xlsx)  
-- [Bug Report (JIRA style)](./Manual-Testing/Bug-Report.pdf)  
-- [Postman API Collection](./API-Testing/Postman-Collection.json)  
-- [SQL Queries](./Database-Testing/SQL-Queries.sql)  
-- [JMeter Load Test Plan](./Load-Testing/JMeter-Test-Plan.jmx)  
-- [Automation Script – Login Test (Java)](./Automation-Testing/Selenium-Java-Scripts/LoginTest.java)  
-- [BDD Feature File – Login](./Automation-Testing/Cucumber-Projects/features/login.feature)  
+- [Test Plan](./Manual-Testing/Test-Plan.docx)
+- [Test Cases](./Manual-Testing/Test-Cases.xlsx)
+- [Bug Report](./Manual-Testing/Bug-Report.docx)
+
 
 ---
 
